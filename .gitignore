@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Model downloads and training output
+models/
+results/
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+
+# Notebook and editor files
+.ipynb_checkpoints/
+.vscode/
+.idea/
